@@ -1,0 +1,70 @@
+{
+  "adf": {
+    "T_AVG": {
+      "ADF Statistic": -3.6302653121917707,
+      "p-value": 0.0052080944435442525,
+      "Lag digunakan": 19,
+      "Jumlah observasi": 1622,
+      "Critical Value 1%": -3.4343880265995215,
+      "Critical Value 5%": -2.8633235546096194,
+      "Critical Value 10%": -2.56771952639493,
+      "Kesimpulan": "Stasioner"
+    },
+    "RH_AVG": {
+      "ADF Statistic": -7.127196233833456,
+      "p-value": 3.594596529366648e-10,
+      "Lag digunakan": 8,
+      "Jumlah observasi": 1633,
+      "Critical Value 1%": -3.4343607832380814,
+      "Critical Value 5%": -2.8633115295706735,
+      "Critical Value 10%": -2.5677131231763433,
+      "Kesimpulan": "Stasioner"
+    },
+    "RR": {
+      "ADF Statistic": -11.544199398026219,
+      "p-value": 3.573874079481637e-21,
+      "Lag digunakan": 6,
+      "Jumlah observasi": 1635,
+      "Critical Value 1%": -3.4343558693461547,
+      "Critical Value 5%": -2.8633093605997613,
+      "Critical Value 10%": -2.567711968221904,
+      "Kesimpulan": "Stasioner"
+    },
+    "FF_AVG": {
+      "ADF Statistic": -5.507543107046049,
+      "p-value": 2.0060326802253488e-06,
+      "Lag digunakan": 15,
+      "Jumlah observasi": 1626,
+      "Critical Value 1%": -3.434378077206262,
+      "Critical Value 5%": -2.8633191630261203,
+      "Critical Value 10%": -2.5677171879165286,
+      "Kesimpulan": "Stasioner"
+    }
+  },
+  "rolling": {
+    "T_AVG": {
+      "rolling_mean_min": 20.026043639845792,
+      "rolling_mean_max": 20.71905600597428,
+      "rolling_std_min": 0.922787932991396,
+      "rolling_std_max": 1.2458345150907437
+    },
+    "RH_AVG": {
+      "rolling_mean_min": 74.56225939051264,
+      "rolling_mean_max": 80.30283508537084,
+      "rolling_std_min": 5.737686769521113,
+      "rolling_std_max": 8.182578741756096
+    },
+    "RR": {
+      "rolling_mean_min": 5.109484514967634,
+      "rolling_mean_max": 7.83771042110622,
+      "rolling_std_min": 9.768261078883581,
+      "rolling_std_max": 13.240372441383794
+    },
+    "FF_AVG": {
+      "rolling_mean_min": 3.0657534246575344,
+      "rolling_mean_max": 3.83013698630137,
+      "rolling_std_min": 1.0422997135211893,
+      "rolling_std_max": 1.3613335237251794
+    }
+  }
+}
